@@ -18,10 +18,10 @@ Beyond the tutorial, I wrote my own analysis query in `layoffs_data_exploratory_
 - **Finding:** In 2020, Transportation had the most layoffs, with 29,312 total laid off. Travel followed in a close second, which makes sense given the COVID-19 outbreak at the time.
 
 ## What I learned
-- How to identify which data should be deleted
-- New SQL statements and techniques
-- How to protect the original raw data by cleaning and preparing a copy in staging tables
-- Previewing data with `SELECT` statements before modifying it, to confirm which rows will be affected
+- Protecting raw data by doing all cleaning in staging tables
+- Previewing affected rows with `SELECT` before updating or deleting
+- Deciding when a missing value can be filled in and when a row should be removed
+- Using CTEs to break a complex question into readable steps
 
 ## Credits
 - Tutorial: https://www.youtube.com/watch?v=4UltKCnnnTA&t=7s BY Alex The Analyst on Youtube
